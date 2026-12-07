@@ -69,6 +69,7 @@ main{
 section#ficha{
   background-color: var(--fundo-card);
   padding: 20px;
+  height: 380px;
   border-radius: 20px;
   grid-column: 2;
   text-align: justify;
@@ -219,12 +220,29 @@ footer{
   background-color: var(--destaque);
   color: var(--texto-inverso);
   text-align: center;
-  padding: 15px;
+  padding: 8px;
+  height: 32px;
 }
 
 /* Para telas maiores que a do telefone*/
 
 @media screen and (min-width: 768px) {
+  main{
+    grid-template-columns: auto 300px 1fr auto;
+  }
+
+  section#ficha{
+    grid-column: 2/3;
+    height: fit-content; /*Pra ficar da altra do content na tela*/
+    position: sticky;
+    top: 60px;
+    bottom: 30px;
+  }
+
+  section#detalhes{
+    grid-column: 3 / 4;
+  }
+
     #skill-container{
       grid-template-columns: 1fr 1fr;
     }
