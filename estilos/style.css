@@ -26,9 +26,9 @@
 body.escuro{
    --fundo-principal:#222222;
   --texto:#e0e0e0;
-  --texto-inverso:#333333;
-  --destaque:#2256ff;
-  --destaque-inverso:#0641e2;
+  --texto-inverso:#5c5757;
+  --destaque:#060242;
+  --destaque-inverso:#22208b;
   --fundo-card:#444444;
 }
 
