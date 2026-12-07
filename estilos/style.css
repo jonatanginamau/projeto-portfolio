@@ -23,11 +23,21 @@
   --fundo-card:#ffffff;
 }
 
+body.escuro{
+   --fundo-principal:#222222;
+  --texto:#e0e0e0;
+  --texto-inverso:#333333;
+  --destaque:#2256ff;
+  --destaque-inverso:#0641e2;
+  --fundo-card:#444444;
+}
+
 body{
   font-family: 'Times New Roman', Times, serif;
   line-height: 1.5em;
   background-color: var(--fundo-principal);
   color: var(--texto);
+  transition: background-color 0.5s, color 0.5s;
 }
 
 header{
