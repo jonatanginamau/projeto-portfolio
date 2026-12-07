@@ -57,3 +57,52 @@ nav#menu a:hover{
  
 }
 
+main{
+  display: grid;
+  grid-template-columns: auto 90vw auto;
+  gap: 20px;
+  margin-top: 15px;
+}
+
+section#ficha{
+  background-color: var(--fundo-card);
+  padding: 20px;
+  border-radius: 20px;
+  grid-column: 2;
+}
+section#ficha img.foto{
+  width: 200px;
+  aspect-ratio: 1/1; /*Tipo aquelas 1:9 pics do insta*/
+  overflow: hidden;
+  object-fit: cover; /*Pra cobrir*/
+  border-radius: 50%;
+  border: 5px solid var(--fundo-card);
+  outline: 5px solid var(--destaque);/*Lado de fora da borda*/
+  /*-- Essas 2 linhas são pra centelizar a pic --*/
+  display: block;
+  margin: auto;
+  /*------------------------------*/
+  margin-bottom: 15px;
+}
+section#ficha h1{
+  color: var(--destaque);
+  margin: 10px 0;
+  font-size: 2em;
+  text-align: center;
+}
+
+div#social{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.4em;
+  gap: 10px;
+  margin-top: 13px;
+}
+div#social a{
+  color:var(--destaque);
+  transition: color 0.5s;
+}
+div#social a:hover{
+  color: var(--destaque-inverso);
+}
